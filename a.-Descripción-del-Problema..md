@@ -1,4 +1,6 @@
-## Game of Sorts.
+<p align="center">
+<img src="https://res.cloudinary.com/dek4evg4t/image/upload/v1540058798/gos_logo.png" width="350"/>
+</p>
 
 Game of Sorts es un proyecto referente al Curso de _Algoritmos y Estructuras de Datos I del ITCR_ por parte de la Carrera de _Ingeniería en Computadores_. GoS, de ahora en adelante, es un juego **side scroller**. El jugador maneja a un caballero medieval montado en un grifo que vuela durante todo el juego. El grifo se puede mover hacia **cualquier dirección**, pero el juego avanza 
 únicamente hacia la derecha. Al presionar un botón, el grifo escupe fuego que puede utilizarse para atacar a los enemigos.
@@ -16,10 +18,7 @@ Cuando el jugador derriba a un dragón, la oleada cambia de alineación:
       árbol. Si el padre de uno o más dragones mueren, se les busca un reemplazo.  
     ● Árbol AVL por edades.
 
-GoS juego es cliente servidor. El único propósito del servidor es **generar y ordenar las oleadas**. Además, GoS tiene un **log de eventos** que muestra todo lo que está ocurriendo. 
+GoS juego es cliente servidor. El único propósito del servidor es **generar y ordenar las oleadas**. Además, GoS Cliente tiene un **log de eventos** que muestra todo lo que está ocurriendo. De igual forma el server, tiene un log de eventos **(en la consola del server)** que muestra todos los ordenamientos resultantes  y toda la actividad del mismo.
 
-<p align="center">
-<img src="https://res.cloudinary.com/dek4evg4t/image/upload/v1540061982/gos_logo2.png" width="200"/>
-</p>
 
 
