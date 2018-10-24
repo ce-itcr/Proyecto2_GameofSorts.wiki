@@ -7,18 +7,13 @@ esquina, sus características: _Nombre, generado aleatoriamente, Velocidad de Re
 
 Cuando el jugador derriba a un dragón, la oleada cambia de alineación: 
 
-● Inicialmente aparecen en completo desorden.
-
-● Selection sort según edad (aleatoriamente de menor a mayor o viceversa). 
-
-● Insertion sort por velocidad (aleatoriamente de menor a mayor o viceversa). 
-
-● Quick Sort por edad (aleatoriamente de menor a mayor o viceversa). 
-
-● Arbol binario por familias. Visualmente se debe ver la alineación de los dragones como un 
-árbol. Si el padre de uno o más dragones mueren, se les busca un reemplazo.  
-
-● Árbol AVL por edades.
+    ● Inicialmente aparecen en completo desorden.
+    ● Selection sort según edad (aleatoriamente de menor a mayor o viceversa). 
+    ● Insertion sort por velocidad (aleatoriamente de menor a mayor o viceversa). 
+    ● Quick Sort por edad (aleatoriamente de menor a mayor o viceversa). 
+    ● Arbol binario por familias. Visualmente se debe ver la alineación de los dragones como un 
+      árbol. Si el padre de uno o más dragones mueren, se les busca un reemplazo.  
+    ● Árbol AVL por edades.
 
 GoS juego es cliente servidor. El único propósito del servidor es **generar y ordenar las oleadas**. Además, GoS tiene un **log de eventos** que muestra todo lo que está ocurriendo. 
 
