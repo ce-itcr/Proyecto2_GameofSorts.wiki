@@ -1,5 +1,5 @@
 ### Selection Sort.
-Breve Descripción de Implementación.
+  Se implementó el algoritmo de ordenamiento **SelectionSort** en el servidor con el fin de mantener un orden en las oleadas de enemigos que son mostrados en pantalla con el fin de atacar al jugador y finalizar de esta forma el juego.
 
 
 ### Insertion Sort.
