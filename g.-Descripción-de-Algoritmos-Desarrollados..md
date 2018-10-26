@@ -17,10 +17,10 @@ Se creó un algoritmo que controla el movimiento principal de todos los elemento
 Una vez que el contador explicado en **Main Movement** que determina el disparo de los enemigos supera el atributo de cada enemigo llamado "rechargeSpeed", establecido de manera aleatoria, inicia la animación de disparo. A la hora de crear la bala se define un número entero aleatorio que va desde -1 hasta 1, este valor determina el ángulo de inclinación sobre el eje y en el que será lanzado el disparo.
 
 ### Collision Enemies.
-Se diseñó un método llamado **getDistance**, que recibe como parámetros la posición en los ejes **x** y  **y** de los dos objetos que se quieren comparar. Funciona igual que la fórmula de distancia entre puntos de un plano cartesiano. Las colisiones funcionan comparando el valor obtenido de este método con la suma de el radio de la imagen de los dos objetos a los que se desea verificar si han colisionado. Si la suma de los radios es mayor, existe colisión.
+Se diseñó un método llamado **getDistance**, que recibe como parámetros la posición en los ejes **"x"** y  **"y"** de los dos objetos que se quieren comparar. Funciona igual que la fórmula de distancia entre puntos de un plano cartesiano. Las colisiones funcionan comparando el valor obtenido de este método con la suma de el radio de la imagen de los dos objetos a los que se desea verificar si han colisionado. Si la suma de los radios es mayor, existe colisión.
 
 ### Check If Enemies Escape.
-Se recorre la totalidad de los enemigos, y se verifica si su posición en **y** es menor a 0, si esto ocurre el jugador perderá una vida y el enemigo habrá escapado.
+Se recorre la totalidad de los enemigos, y se verifica si su posición en **"y"** es menor a 0, si esto ocurre el jugador perderá una vida y el enemigo habrá escapado.
 
 <p align="center">
 <img src="https://res.cloudinary.com/dek4evg4t/image/upload/v1540061982/gos_logo2.png" width="200"/>
