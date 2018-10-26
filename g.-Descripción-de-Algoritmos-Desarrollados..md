@@ -22,6 +22,9 @@ Se diseñó un método llamado **getDistance**, que recibe como parámetros la p
 ### Check If Enemies Escape.
 Se recorre la totalidad de los enemigos, y se verifica si su posición en **"y"** es menor a 0, si esto ocurre el jugador perderá una vida y el enemigo habrá escapado.
 
+### Pause Manager.
+Dentro de la clase **KeyListeners**, en el método **handle** se define que al presionar la tecla **"P"**, el gameLoop definido en la clase **GameViewManager** se detendrá. Al suceder esto, se reproducirá un sonido perteneciente a la clase **MusicPlayer** que indica que el juego se ha pausado. Adicionalmente, la música de fondo disminuirá su volumen. El juego retomará su gameLoop al presionar nuevamente la tecla **"P"**, y la música de fondo retomará su volumen inicial.
+
 <p align="center">
 <img src="https://res.cloudinary.com/dek4evg4t/image/upload/v1540061982/gos_logo2.png" width="200"/>
 </p>
