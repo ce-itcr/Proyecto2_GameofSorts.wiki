@@ -1,4 +1,4 @@
-## Proyecto II - Game of Sorts.
+### Proyecto II - Game of Sorts.
 
 ### Curso: Algoritmos y Estructuras de Datos I.
 
