@@ -1,8 +1,5 @@
 ### 1. Lista de features e historias de usuario identificados de la especificación.
-#### 1.1. Lista de Features.
-```
-```
-#### 1.2. Hisorias de Usuario.
+#### 1.1. Hisorias de Usuario.
 ```
 1.1.1 Como usuario, deseo que se tenga un personaje con el cual se pueda enfrentar a los dragones enemigos
 	Como usuario, deseo poder dispararle a los enemigos
