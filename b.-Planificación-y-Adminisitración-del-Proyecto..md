@@ -62,6 +62,10 @@
 
 ### 3. Plan de iteraciones en forma dedesarrollo incremental. 
 
+<a href = ""><img src="https://cloudinary.com/console/media_library/asset/image/upload/Plan_de_iteraciones_proyecto_2" />
+
+
+
 ### 4. Descomposición de cada user story en tareas. 
 ```
 Servidor
