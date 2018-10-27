@@ -62,7 +62,7 @@
 
 ### 3. Plan de iteraciones en forma dedesarrollo incremental. 
 
-<a href = ""><img src="https://cloudinary.com/console/media_library/asset/image/upload/Plan_de_iteraciones_proyecto_2" />
+<a href = ""><img src="http://res.cloudinary.com/dbxmfax2g/image/upload/v1540615180/Plan_de_iteraciones_proyecto_2.png" />
 
 
 
