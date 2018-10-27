@@ -1,3 +1,1 @@
-<p align="center">
-<img src="https://ibb.co/nQFyoA"/>
-</p>
+![](https://ibb.co/nQFyoA)
